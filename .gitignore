@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+*.swp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Raw API pulls (regenerate with `python pipeline.py`; too large for git)
+raw/
+
+# Derived datasets (regenerate from pipeline). Two small demo-ready
+# outputs are force-included below so the repo has concrete artifacts.
+output/*.csv
+!output/top50_priority.csv
+!output/twin_parks_record.csv
